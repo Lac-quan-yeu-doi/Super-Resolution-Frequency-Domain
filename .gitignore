@@ -1,0 +1,14 @@
+__pycache__
+.vscode/
+
+data/
+model/
+P_unzipped_images/
+
+*.pth
+*.jpg
+*.png
+!inference_images/*.png
+*.zip
+*.md
+*.onnx
